@@ -1,0 +1,1 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="0jW4:Y(aSd-U|FbH_BYE" x="0" y="0"><statement name="HANDLER"><block type="device_show_number" id="`ZcQut*5{1dD~Xt`Q^QF"><value name="number"><block type="device_get_light_level" id="pM9Z`S1JUD}Eq6gBIgW|"></block></value></block></statement></block></xml>
